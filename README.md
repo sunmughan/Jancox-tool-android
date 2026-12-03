@@ -41,3 +41,11 @@
 - [GitHub](https://github.com/wahyu6070)
 - [Support](https://www.youtube.com/c/wahyu6070)
 - [Telegram](https://t.me/wahyu6070group)
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
